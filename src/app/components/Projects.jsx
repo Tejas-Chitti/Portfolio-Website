@@ -1,4 +1,4 @@
-import { Github, ExternalLink } from "lucide-react";
+import { ExternalLink } from "lucide-react";
 import { Card } from "./ui/card";
 import { Button } from "./ui/button";
 import { Badge } from "./ui/badge";
@@ -16,7 +16,7 @@ const projects = [
     ],
     metrics: "<3px error \u2022 3\xD7 faster inference",
     tags: ["Python", "C++", "CUDA", "PyTorch", "OpenCV", "TensorRT", "YOLOv8", "Computer Vision"],
-    github: "https://github.com"
+    website: "https://fever-perm-92569525.figma.site/"
   },
   {
     id: "2",
@@ -30,7 +30,7 @@ const projects = [
     ],
     metrics: "95% accuracy \u2022 <2s latency",
     tags: ["Python", "EasyOCR", "FAISS", "OpenAI", "RAG", "FastAPI", "Vector Search"],
-    github: "https://github.com"
+    github: "https://github.com/Tejas-Chitti/Balanced-Meal-Recommendation-System"
   },
   {
     id: "3",
@@ -58,7 +58,7 @@ const projects = [
     ],
     metrics: "15% F1 improvement \u2022 20% gap reduction",
     tags: ["Python", "XGBoost", "Pandas", "Seaborn", "Feature Engineering", "ML"],
-    github: "https://github.com"
+    github: "https://github.com/Tejas-Chitti/E-commerce-Purchase-Forecasting"
   },
   {
     id: "5",
@@ -145,8 +145,19 @@ export function Projects() {
     asChild
   >
                       <a href={project.github} target="_blank" rel="noopener noreferrer">
-                        <Github className="mr-2 h-4 w-4" />
+                        <ExternalLink className="mr-2 h-4 w-4" />
                         Code
+                      </a>
+                    </Button>}
+                  {project.website && <Button
+    size="sm"
+    variant="outline"
+    className="border-[#00ffea]/50 text-[#00ffea] hover:bg-[#00ffea]/10"
+    asChild
+  >
+                      <a href={project.website} target="_blank" rel="noopener noreferrer">
+                        <ExternalLink className="mr-2 h-4 w-4" />
+                        Website
                       </a>
                     </Button>}
                   {project.demo && <Button
