@@ -4,7 +4,7 @@ import { motion } from "motion/react";
 export function Hero() {
   const handleDownloadResume = () => {
     const link = document.createElement("a");
-    link.href = "/resume.pdf";
+    link.href = "/Tejas Chitti Resume Portfolio.pdf";
     link.download = "Tejas_Chitti_Resume.pdf";
     link.click();
   };

@@ -25,7 +25,7 @@ export function Resume() {
   >
           <div className="aspect-[8.5/11]">
             <iframe
-              src="/resume.pdf"
+              src="/Tejas Chitti Resume Portfolio.pdf"
               className="w-full h-full"
               title="Tejas Chitti Resume"
             />
