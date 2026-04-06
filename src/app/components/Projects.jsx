@@ -44,7 +44,7 @@ const projects = [
     ],
     metrics: "5 steps \u2192 1 query \u2022 Real-time SQL generation",
     tags: ["Python", "Streamlit", "OpenAI API", "MySQL", "C++", "NLP", "SQL"],
-    github: "https://github.com"
+    github: "https://github.com/Tejas-Chitti/Supply-Chain-Chatbot"
   },
   {
     id: "4",
@@ -72,8 +72,21 @@ const projects = [
     ],
     metrics: "Full-stack \u2022 Real-time analytics",
     tags: ["JavaScript", "Node.js", "Express", "MySQL", "HTML", "CSS", "REST API"],
-    github: "https://github.com",
-    demo: "https://demo.example.com"
+    github: "https://github.com/Tejas-Chitti/F1-Race-Analytics-Dashboard"
+  },
+  {
+    id: "6",
+    title: "Financial Performance Dashboard & Forecasting Analysis",
+    description: "Built an interactive Power BI dashboard integrated with SQL-based analysis and Python forecasting models to track business KPIs and surface actionable financial insights.",
+    results: [
+      "Identified revenue drivers and cost inefficiencies through SQL analysis and forecasting models",
+      "Tracked KPIs (revenue, profitability, costs) via an interactive Power BI dashboard",
+      "Improved financial decision-making with data-driven insights",
+      "Increased visibility into business performance across key metrics"
+    ],
+    metrics: "Revenue drivers identified • KPI tracking",
+    tags: ["Power BI", "SQL", "Python", "Pandas", "NumPy", "Data Visualization"],
+    github: "https://github.com/Tejas-Chitti/Financial-Dasboard-Forecasting-Analysis"
   }
 ];
 export function Projects() {
