@@ -47,7 +47,7 @@ const skillCategories = [
   }
 ];
 export function Skills() {
-  return <section id="skills" className="py-20 px-6 bg-[#010314]/50">
+  return <section id="skills" className="py-20 px-6 bg-surface-alt">
       <div className="max-w-6xl mx-auto">
         <motion.div
     initial={{ opacity: 0, y: 20 }}
@@ -56,9 +56,9 @@ export function Skills() {
     transition={{ duration: 0.6 }}
   >
           <h2 className="mb-4" style={{ fontSize: "3rem", fontWeight: 700 }}>
-            <span className="text-[#00ffea]">Skills & Technologies</span>
+            <span className="text-accent">Skills & Technologies</span>
           </h2>
-          <p className="text-gray-400 mb-12" style={{ fontSize: "1.125rem" }}>
+          <p className="text-foreground-subtle mb-12" style={{ fontSize: "1.125rem" }}>
             Technologies and tools from my resume and project work
           </p>
         </motion.div>
@@ -70,15 +70,15 @@ export function Skills() {
     whileInView={{ opacity: 1, y: 0 }}
     viewport={{ once: true }}
     transition={{ delay: index * 0.1, duration: 0.5 }}
-    className="bg-black/40 border border-[#00ffea]/20 rounded-lg p-6"
+    className="bg-card border border-border rounded-lg p-6"
   >
-              <h3 className="text-[#00ffea] mb-4" style={{ fontSize: "1.25rem", fontWeight: 600 }}>
+              <h3 className="text-accent mb-4" style={{ fontSize: "1.25rem", fontWeight: 600 }}>
                 {category.title}
               </h3>
               <div className="flex flex-wrap gap-2">
                 {category.skills.map((skill) => <span
     key={skill}
-    className="bg-[#010314] border border-gray-700 text-gray-300 px-3 py-1 rounded text-sm hover:border-[#00ffea]/50 hover:text-[#00ffea] transition-colors duration-200"
+    className="bg-background border border-border-neutral text-foreground-muted px-3 py-1 rounded text-sm hover:border-accent/50 hover:text-accent transition-colors duration-200"
   >
                     {skill}
                   </span>)}

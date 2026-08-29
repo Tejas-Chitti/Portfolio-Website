@@ -10,7 +10,7 @@ export function About() {
           transition={{ duration: 0.6 }}
         >
           <h2 className="mb-4" style={{ fontSize: "3rem", fontWeight: 700 }}>
-            <span className="text-[#00ffea]">About Me</span>
+            <span className="text-accent">About Me</span>
           </h2>
         </motion.div>
 
@@ -19,10 +19,10 @@ export function About() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ delay: 0.2, duration: 0.6 }}
-          className="bg-[#010314] border border-[#00ffea]/20 rounded-lg p-8"
+          className="bg-card border border-border rounded-lg p-8"
         >
           <div
-            className="space-y-4 text-gray-300"
+            className="space-y-4 text-foreground-muted"
             style={{ fontSize: "1.125rem", lineHeight: 1.8 }}
           >
             <p>
@@ -47,26 +47,26 @@ export function About() {
             </p>
           </div>
 
-          <div className="mt-8 pt-8 border-t border-[#00ffea]/20">
+          <div className="mt-8 pt-8 border-t border-border">
             <h3
-              className="text-[#00ffea] mb-4"
+              className="text-accent mb-4"
               style={{ fontSize: "1.25rem", fontWeight: 600 }}
             >
               Education & Certifications
             </h3>
-            <div className="space-y-3 text-gray-300">
+            <div className="space-y-3 text-foreground-muted">
               <div>
                 <p style={{ fontWeight: 600 }}>B.S. Computer Science</p>
-                <p className="text-gray-400">
+                <p className="text-foreground-subtle">
                   Stony Brook University • Expected December 2026
                 </p>
-                <p className="text-gray-500 text-sm mt-1">
+                <p className="text-foreground-faint text-sm mt-1">
                   Relevant Coursework: Data Structures & Algorithms, Advanced
                   Python, Data Science, Statistics, Linear Algebra, NLP
                 </p>
               </div>
               <div className="mt-4">
-                <p className="text-gray-400 text-sm">
+                <p className="text-foreground-subtle text-sm">
                   Certification: Oracle Cloud Infrastructure 2024 Generative AI
                   Certified Professional — August 2024
                 </p>

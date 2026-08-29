@@ -2,29 +2,34 @@
 
 :root {
   --font-size: 16px;
-  --background: #000000;
-  --foreground: #ffffff;
-  --card: #010314;
-  --card-foreground: #ffffff;
-  --popover: #010314;
-  --popover-foreground: #ffffff;
-  --primary: #00ffea;
-  --primary-foreground: #000000;
-  --secondary: #010314;
-  --secondary-foreground: #00ffea;
-  --muted: #010314;
-  --muted-foreground: #999999;
-  --accent: #00ffea;
-  --accent-foreground: #000000;
+  --background: oklch(0.16 0.02 258);
+  --surface-alt: oklch(0.145 0.018 258);
+  --foreground: oklch(0.96 0.004 258);
+  --foreground-muted: oklch(0.72 0.01 258);
+  --foreground-subtle: oklch(0.52 0.01 258);
+  --foreground-faint: oklch(0.42 0.01 258);
+  --card: oklch(0.195 0.022 258);
+  --card-foreground: oklch(0.96 0.004 258);
+  --popover: oklch(0.195 0.022 258);
+  --popover-foreground: oklch(0.96 0.004 258);
+  --primary: oklch(0.78 0.13 195);
+  --primary-foreground: oklch(0.16 0.02 258);
+  --secondary: oklch(0.195 0.022 258);
+  --secondary-foreground: oklch(0.78 0.13 195);
+  --muted: oklch(0.195 0.022 258);
+  --muted-foreground: oklch(0.72 0.01 258);
+  --accent: oklch(0.78 0.13 195);
+  --accent-foreground: oklch(0.16 0.02 258);
   --destructive: #d4183d;
   --destructive-foreground: #ffffff;
-  --border: rgba(0, 255, 234, 0.2);
+  --border: oklch(0.32 0.02 258 / 45%);
+  --border-neutral: oklch(0.4 0.01 258 / 60%);
   --input: transparent;
-  --input-background: #010314;
+  --input-background: oklch(0.195 0.022 258);
   --switch-background: #cbced4;
   --font-weight-medium: 500;
   --font-weight-normal: 400;
-  --ring: #00ffea;
+  --ring: oklch(0.78 0.13 195);
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
   --chart-3: oklch(0.398 0.07 227.392);
@@ -80,7 +85,12 @@
 
 @theme inline {
   --color-background: var(--background);
+  --color-surface-alt: var(--surface-alt);
   --color-foreground: var(--foreground);
+  --color-foreground-muted: var(--foreground-muted);
+  --color-foreground-subtle: var(--foreground-subtle);
+  --color-foreground-faint: var(--foreground-faint);
+  --color-border-neutral: var(--border-neutral);
   --color-card: var(--card);
   --color-card-foreground: var(--card-foreground);
   --color-popover: var(--popover);
@@ -126,6 +136,7 @@
 
   body {
     @apply bg-background text-foreground;
+    font-family: "Inter", system-ui, sans-serif;
   }
 
   /**
@@ -135,6 +146,7 @@
 
   html {
     font-size: var(--font-size);
+    scroll-behavior: smooth;
   }
 
   h1 {
